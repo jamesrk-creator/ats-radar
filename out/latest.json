@@ -1,8 +1,8 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "profiles": {
   "finance_ai": {
-   "matched": 151,
+   "matched": 145,
    "new": [],
    "all_urls": [
     "https://job-boards.eu.greenhouse.io/agency/jobs/4784881101",
@@ -122,12 +122,6 @@
     "https://job-boards.greenhouse.io/innodatainc/jobs/4266629009",
     "https://job-boards.greenhouse.io/innodatainc/jobs/4266798009",
     "https://job-boards.greenhouse.io/scaleai/jobs/4565836005",
-    "https://job-boards.greenhouse.io/xai/jobs/4931315007",
-    "https://job-boards.greenhouse.io/xai/jobs/5017529007",
-    "https://job-boards.greenhouse.io/xai/jobs/5207615007",
-    "https://job-boards.greenhouse.io/xai/jobs/5216075007",
-    "https://job-boards.greenhouse.io/xai/jobs/5227951007",
-    "https://job-boards.greenhouse.io/xai/jobs/5273897007",
     "https://jobs.ashbyhq.com/10xteam/10e8c6d1-5795-451d-9fa6-066fb9970b9a",
     "https://jobs.ashbyhq.com/10xteam/1f4b3e07-9315-4c44-841a-9a8a67a71264",
     "https://jobs.ashbyhq.com/10xteam/42cd8a7d-5455-4622-abc7-a771549182a7",
@@ -174,5 +168,7 @@
    ]
   }
  },
- "errors": []
+ "errors": [
+  "greenhouse/xai: HTTP Error 404: Not Found"
+ ]
 }
