@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "profiles": {
   "finance_ai": {
    "matched": 145,
@@ -154,18 +154,7 @@
   },
   "green_early_career": {
    "matched": 10,
-   "new": [
-    {
-     "title": "Content marketer",
-     "location": "San Francisco Remote",
-     "url": "https://jobs.ashbyhq.com/Watershed/f42a7d68-461e-4086-8e7a-d6f23b3f41a2",
-     "updated": "2026-12-07T17:29:27.303+00:00",
-     "pay": "$142.6K \u2013 $164K \u2022 Offers Equity",
-     "snippet": "ABOUT WATERSHED Watershed https://watershed.com/ is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We are looking for team members who love product-building, want to work hard at ",
-     "ats": "ashby",
-     "board": "watershed"
-    }
-   ],
+   "new": [],
    "all_urls": [
     "https://careers.ovo.com/?gh_jid=5909270",
     "https://jobs.ashbyhq.com/Watershed/036a9fef-e915-4a51-a641-6d9804ac5f4d",
