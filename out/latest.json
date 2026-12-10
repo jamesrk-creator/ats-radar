@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "profiles": {
   "finance_ai": {
    "matched": 145,
@@ -153,8 +153,19 @@
    ]
   },
   "green_early_career": {
-   "matched": 9,
-   "new": [],
+   "matched": 10,
+   "new": [
+    {
+     "title": "Sales and Marketing Coordinator",
+     "location": "Singapore Remote",
+     "url": "https://jobs.ashbyhq.com/sylvera/f0132155-ea75-4af3-98c3-27f1cd49734e",
+     "updated": "2026-12-10T10:25:11.644+00:00",
+     "pay": "",
+     "snippet": "WHAT IS SYLVERA ANYWAY? \u200d\ud83d\udc69\u200d\ud83d\udc68\ud83c\udf33 Sylvera helps organisations make confident decisions in carbon and commodity markets. We independently assess the quality of carbon projects, track market pricing and supply signals, and provide geospatial and carbon intensity data \u2014 giving our clients the clarity they need to invest in real climate action. We're a team of 130+ scientists, engineers, and market expert",
+     "ats": "ashby",
+     "board": "sylvera"
+    }
+   ],
    "all_urls": [
     "https://careers.ovo.com/?gh_jid=5909270",
     "https://jobs.ashbyhq.com/Watershed/036a9fef-e915-4a51-a641-6d9804ac5f4d",
@@ -163,6 +174,7 @@
     "https://jobs.ashbyhq.com/Watershed/77557897-bfee-403e-bd98-e6310146baa2",
     "https://jobs.ashbyhq.com/Watershed/de1ae38a-6d7d-4154-b8f4-5fbb323f0419",
     "https://jobs.ashbyhq.com/Watershed/f42a7d68-461e-4086-8e7a-d6f23b3f41a2",
+    "https://jobs.ashbyhq.com/sylvera/f0132155-ea75-4af3-98c3-27f1cd49734e",
     "https://jobs.ashbyhq.com/toogoodtogo/18ab81a5-3b6c-4b1f-aaf1-b3af3012aed6",
     "https://jobs.ashbyhq.com/toogoodtogo/9a40bacd-5380-4031-b573-4d25fbaccf0b"
    ]
