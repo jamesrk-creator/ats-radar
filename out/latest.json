@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "profiles": {
   "finance_ai": {
    "matched": 145,
@@ -153,17 +153,17 @@
    ]
   },
   "green_early_career": {
-   "matched": 10,
+   "matched": 11,
    "new": [
     {
-     "title": "Sales and Marketing Coordinator",
-     "location": "Singapore Remote",
-     "url": "https://jobs.ashbyhq.com/sylvera/f0132155-ea75-4af3-98c3-27f1cd49734e",
-     "updated": "2026-12-10T10:25:11.644+00:00",
+     "title": "B2C Marketing Student Worker ",
+     "location": "Brussels, Belgium Remote",
+     "url": "https://jobs.ashbyhq.com/toogoodtogo/3bd6fe94-6a7b-4ef3-83bf-d58fe442afb6",
+     "updated": "2026-12-11T17:47:11.861+00:00",
      "pay": "",
-     "snippet": "WHAT IS SYLVERA ANYWAY? \u200d\ud83d\udc69\u200d\ud83d\udc68\ud83c\udf33 Sylvera helps organisations make confident decisions in carbon and commodity markets. We independently assess the quality of carbon projects, track market pricing and supply signals, and provide geospatial and carbon intensity data \u2014 giving our clients the clarity they need to invest in real climate action. We're a team of 130+ scientists, engineers, and market expert",
+     "snippet": "Eligibility Notice: Open only to students currently enrolled in a relevant study program (Marketing, Communications, Journalism, Languages, or a related field) in Belgium, eligible for a Belgian student contract, and available to work 2 days (16 hours) per week. What We Are Looking For - Education & Availability: Currently enrolled in a relevant study program (Marketing, Communications, Journalism",
      "ats": "ashby",
-     "board": "sylvera"
+     "board": "toogoodtogo"
     }
    ],
    "all_urls": [
@@ -176,6 +176,7 @@
     "https://jobs.ashbyhq.com/Watershed/f42a7d68-461e-4086-8e7a-d6f23b3f41a2",
     "https://jobs.ashbyhq.com/sylvera/f0132155-ea75-4af3-98c3-27f1cd49734e",
     "https://jobs.ashbyhq.com/toogoodtogo/18ab81a5-3b6c-4b1f-aaf1-b3af3012aed6",
+    "https://jobs.ashbyhq.com/toogoodtogo/3bd6fe94-6a7b-4ef3-83bf-d58fe442afb6",
     "https://jobs.ashbyhq.com/toogoodtogo/9a40bacd-5380-4031-b573-4d25fbaccf0b"
    ]
   }
