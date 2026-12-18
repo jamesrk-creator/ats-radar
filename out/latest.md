@@ -1,4 +1,4 @@
-# ATS radar 2026-12-17
+# ATS radar 2026-12-18
 
 New since the last run, from employers' own job boards (Greenhouse, Lever, Ashby APIs).
 
