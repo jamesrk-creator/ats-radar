@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "profiles": {
   "finance_ai": {
    "matched": 146,
@@ -154,10 +154,9 @@
    ]
   },
   "green_early_career": {
-   "matched": 11,
+   "matched": 10,
    "new": [],
    "all_urls": [
-    "https://careers.ovo.com/?gh_jid=5909270",
     "https://jobs.ashbyhq.com/Watershed/036a9fef-e915-4a51-a641-6d9804ac5f4d",
     "https://jobs.ashbyhq.com/Watershed/0c6b2cc6-dcf6-450d-93a3-db3d47e33c28",
     "https://jobs.ashbyhq.com/Watershed/0c9b5dfd-c2c4-43d5-aa1f-b96b8f33c1d0",
