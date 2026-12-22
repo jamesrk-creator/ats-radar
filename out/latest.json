@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "profiles": {
   "finance_ai": {
    "matched": 146,
@@ -154,8 +154,19 @@
    ]
   },
   "green_early_career": {
-   "matched": 10,
-   "new": [],
+   "matched": 11,
+   "new": [
+    {
+     "title": "B2C Marketing Specialist",
+     "location": "Madrid, Spain Remote",
+     "url": "https://jobs.ashbyhq.com/toogoodtogo/fe6dedf2-cac3-4c7c-b519-0bd79ed5d6c9",
+     "updated": "2026-12-22T09:24:35.135+00:00",
+     "pay": "",
+     "snippet": "Too Good To Go is on a mission to inspire and empower everyone to fight food waste together. Our app connects people with surplus food from stores, restaurants and brands, so good food gets eaten instead of wasted. Your Mission: As B2C Marketing Specialist (f/m/d) for Spain, you will take ownership of end-to-end consumer marketing across owned, paid and organic channels. Your primary objective is ",
+     "ats": "ashby",
+     "board": "toogoodtogo"
+    }
+   ],
    "all_urls": [
     "https://jobs.ashbyhq.com/Watershed/036a9fef-e915-4a51-a641-6d9804ac5f4d",
     "https://jobs.ashbyhq.com/Watershed/0c6b2cc6-dcf6-450d-93a3-db3d47e33c28",
@@ -166,7 +177,8 @@
     "https://jobs.ashbyhq.com/sylvera/f0132155-ea75-4af3-98c3-27f1cd49734e",
     "https://jobs.ashbyhq.com/toogoodtogo/18ab81a5-3b6c-4b1f-aaf1-b3af3012aed6",
     "https://jobs.ashbyhq.com/toogoodtogo/3bd6fe94-6a7b-4ef3-83bf-d58fe442afb6",
-    "https://jobs.ashbyhq.com/toogoodtogo/9a40bacd-5380-4031-b573-4d25fbaccf0b"
+    "https://jobs.ashbyhq.com/toogoodtogo/9a40bacd-5380-4031-b573-4d25fbaccf0b",
+    "https://jobs.ashbyhq.com/toogoodtogo/fe6dedf2-cac3-4c7c-b519-0bd79ed5d6c9"
    ]
   }
  },
