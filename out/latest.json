@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "profiles": {
   "finance_ai": {
    "matched": 146,
@@ -155,18 +155,7 @@
   },
   "green_early_career": {
    "matched": 12,
-   "new": [
-    {
-     "title": "Customer Service Advisor (Zero Carbon Living)",
-     "location": "Glasgow, Scotland, United Kingdom",
-     "url": "https://careers.ovo.com/?gh_jid=5909270",
-     "updated": "2026-12-31T09:24:35-05:00",
-     "pay": "",
-     "snippet": "Role OVO-View Location: Glasgow Team: Customer Care Salary banding: You'll start on a base salary of \u00a326,794, progressing to \u00a327,641 once you reach level 2, having demonstrated consistent performance, increased knowledge and the OVO values. On average, advisors achieve this within 9 to 12 months.&nbsp; Start Dates: 2027 - Wednesday 27th January and Tuesday 2nd February Experience : Learner - custo",
-     "ats": "greenhouse",
-     "board": "ovoenergy"
-    }
-   ],
+   "new": [],
    "all_urls": [
     "https://careers.ovo.com/?gh_jid=5909270",
     "https://jobs.ashbyhq.com/Watershed/036a9fef-e915-4a51-a641-6d9804ac5f4d",
